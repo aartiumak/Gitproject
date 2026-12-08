@@ -1,0 +1,83 @@
+- generic [ref=e343]:
+  - navigation [ref=e345]:
+    - generic [ref=e347]:
+      - link "Automation Automation Practice":
+        - /url: ""
+        - generic [ref=e348] [cursor=pointer]:
+          - heading "Automation" [level=3] [ref=e349]
+          - paragraph [ref=e350]: Automation Practice
+    - text: 
+    - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e351] [cursor=pointer]:
+      - /url: https://rahulshettyacademy.com/hyd-qa-summit
+    - list [ref=e352]:
+      - listitem [ref=e353] [cursor=pointer]:
+        - button " HOME" [ref=e354]:
+          - generic [ref=e355]: 
+          - text: HOME
+      - listitem
+      - listitem [ref=e356] [cursor=pointer]:
+        - button " ORDERS" [ref=e357]:
+          - generic [ref=e358]: 
+          - text: ORDERS
+      - listitem [ref=e359] [cursor=pointer]:
+        - button " Cart" [ref=e360]:
+          - generic [ref=e361]: 
+          - text: Cart
+      - listitem [ref=e362] [cursor=pointer]:
+        - button "Sign Out" [ref=e363]:
+          - generic [aria-hidden] [ref=e364]: 
+          - text: Sign Out
+  - text:    
+  - generic [ref=e365]:
+    - paragraph [ref=e366]: Home | Search
+    - heading "Filters" [level=4] [ref=e368]
+    - generic [ref=e369]:
+      - textbox "search" [ref=e371]
+      - generic [ref=e372]:
+        - heading "Price Range" [level=6] [ref=e373]
+        - generic [ref=e374]:
+          - textbox "Min Price" [ref=e376]
+          - textbox "Max Price" [ref=e378]
+      - generic [ref=e379]:
+        - heading "Categories" [level=6] [ref=e380]
+        - generic [ref=e381]: 
+        - generic [ref=e383]:
+          - checkbox [ref=e384]
+          - generic [ref=e385]: fashion
+        - generic [ref=e386]:
+          - checkbox [ref=e387]
+          - generic [ref=e388]: electronics
+        - generic [ref=e389]:
+          - checkbox [ref=e390]
+          - generic [ref=e391]: household
+      - generic [ref=e392]:
+        - heading "Sub Categories" [level=6] [ref=e393]
+        - generic [ref=e394]: 
+        - generic [ref=e396]:
+          - checkbox [ref=e397]
+          - generic [ref=e398]: t-shirts
+        - generic [ref=e399]:
+          - checkbox [ref=e400]
+          - generic [ref=e401]: shirts
+        - generic [ref=e402]:
+          - checkbox [ref=e403]
+          - generic [ref=e404]: shoes
+        - generic [ref=e405]:
+          - checkbox [ref=e406]
+          - generic [ref=e407]: mobiles
+        - generic [ref=e408]:
+          - checkbox [ref=e409]
+          - generic [ref=e410]: laptops
+      - generic [ref=e411]:
+        - heading "Search For" [level=6] [ref=e412]
+        - generic [ref=e413]: 
+        - generic [ref=e415]:
+          - checkbox [ref=e416]
+          - generic [ref=e417]: men
+        - generic [ref=e418]:
+          - checkbox [ref=e419]
+          - generic [ref=e420]: women
+  - generic [ref=e423]:
+    - generic [ref=e424]: Showing results |
+    - generic [ref=e425]: User can only see maximum 9 products on a page
+  - generic [ref=e426]: Design and Developed By - Kunal Sharma

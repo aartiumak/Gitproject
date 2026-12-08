@@ -1,0 +1,36 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e427]:
+    - navigation [ref=e429]:
+      - generic [ref=e431]:
+        - link "Automation Automation Practice":
+          - /url: ""
+          - generic [ref=e432] [cursor=pointer]:
+            - heading "Automation" [level=3] [ref=e433]
+            - paragraph [ref=e434]: Automation Practice
+      - text: 
+      - link "🎤 Meet Rahul Shetty in person — QA Career Event, Hyderabad, 30 Jan — Get your pass!" [ref=e435] [cursor=pointer]:
+        - /url: https://rahulshettyacademy.com/hyd-qa-summit
+      - list [ref=e436]:
+        - listitem [ref=e437] [cursor=pointer]:
+          - button " HOME" [ref=e438]:
+            - generic [ref=e439]: 
+            - text: HOME
+        - listitem
+        - listitem [ref=e440] [cursor=pointer]:
+          - button " ORDERS" [ref=e441]:
+            - generic [ref=e442]: 
+            - text: ORDERS
+        - listitem [ref=e443] [cursor=pointer]:
+          - button " Cart" [ref=e480]:
+            - generic [ref=e445]: 
+            - text: Cart
+        - listitem [ref=e446] [cursor=pointer]:
+          - button "Sign Out" [ref=e447]:
+            - generic [aria-hidden] [ref=e448]: 
+            - text: Sign Out
+    - generic [ref=e449]:
+      - generic [ref=e450]:
+        - heading "My Cart" [level=1] [ref=e451]
+        - button "Continue Shopping❯" [ref=e452] [cursor=pointer]
+      - heading "No Products in Your Cart !" [level=1] [ref=e482]
+  - alert "No Product in Your Cart" [ref=e484]

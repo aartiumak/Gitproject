@@ -1,0 +1,16 @@
+[     743ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ https://rahulshettyacademy.com/client/#/auth/login:1
+[   19217ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/756.02714f1a3e141e400bf0.js:1
+[   19218ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/756.02714f1a3e141e400bf0.js:1
+[   19310ms] [LOG] 0 @ https://rahulshettyacademy.com/client/135.0f41bbdd0eed69e83266.js:1
+[   19329ms] [LOG] 1 @ https://rahulshettyacademy.com/client/135.0f41bbdd0eed69e83266.js:1
+[   19349ms] [LOG] 2 @ https://rahulshettyacademy.com/client/135.0f41bbdd0eed69e83266.js:1
+[   26639ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/756.02714f1a3e141e400bf0.js:1
+[   27656ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/756.02714f1a3e141e400bf0.js:1
+[   41981ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/756.02714f1a3e141e400bf0.js:1
+[   41981ms] [WARNING] [ngx-spinner]: Property "type" is missed. Please, provide animation type to <ngx-spinner> component
+        and ensure css is added to angular.json file @ https://rahulshettyacademy.com/client/756.02714f1a3e141e400bf0.js:1
